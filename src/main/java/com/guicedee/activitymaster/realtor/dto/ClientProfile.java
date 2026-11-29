@@ -1,5 +1,3 @@
 package com.guicedee.activitymaster.realtor.dto;
 
-public class ClientProfile
-{
-}
+public class ClientProfile {}
